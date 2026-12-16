@@ -1,4 +1,4 @@
-17:17:07 **** Incremental Build of configuration Debug for project stm32f4xx_drivers ****
+17:26:41 **** Incremental Build of configuration Debug for project stm32f4xx_drivers ****
 make -j8 all 
 arm-none-eabi-size  stm32f4xx_drivers.elf 
    text	   data	    bss	    dec	    hex	filename
