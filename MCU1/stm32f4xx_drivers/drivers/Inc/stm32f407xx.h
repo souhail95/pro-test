@@ -136,7 +136,7 @@ typedef struct
 #define SPI1_PCKL_EN()                    ( RCC->APB2ENR |= ( 1 << 12) )
 #define SPI2_PCKL_EN()                    ( RCC->APB1ENR |= ( 1 << 14) )
 #define SPI3_PCKL_EN()                    ( RCC->APB1ENR |= ( 1 << 15) )
-#define SPI4_PCKL_EN()                    ( RCC->APB2ENR |= ( 1 << 13) )
+
 
 #define USART1_PCCK_EN()                  ( RCC->APB2ENR |= ( 1 << 4) )
 #define USART2_PCCK_EN()                  ( RCC->APB1ENR |= ( 1 << 17) )
