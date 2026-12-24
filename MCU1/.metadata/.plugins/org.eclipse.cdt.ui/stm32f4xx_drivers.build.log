@@ -1,10 +1,10 @@
-17:26:41 **** Incremental Build of configuration Debug for project stm32f4xx_drivers ****
+15:19:47 **** Incremental Build of configuration Debug for project stm32f4xx_drivers ****
 make -j8 all 
 arm-none-eabi-size  stm32f4xx_drivers.elf 
    text	   data	    bss	    dec	    hex	filename
-   1764	      0	   1568	   3332	    d04	stm32f4xx_drivers.elf
+    732	      0	   1568	   2300	    8fc	stm32f4xx_drivers.elf
 Finished building: default.size.stdout
  
 
-17:26:42 Build Finished. 0 errors, 0 warnings. (took 224ms)
+15:19:47 Build Finished. 0 errors, 0 warnings. (took 288ms)
 
